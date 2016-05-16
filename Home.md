@@ -16,10 +16,10 @@ public static void main(String[] args) {
 
 >Here is a separate paragraph
 
-Tabular data
-Issue | Description | Assignee | Status
+>Here is a Tabular data
+|Issue | Description | Assignee | Status|
 ----------------------------------------
-UI issue | Image distortion in home page's banner | John Doe | In-progress
-Web service issue | SOAP fault due to incorrect input validation | Patrick Swayze | Open
+|UI issue | Image distortion in home page's banner | John Doe | In-progress|
+|Web service issue | SOAP fault due to incorrect input validation | Patrick Swayze | Open|
 
-Many thanks to ![Ranadeep Sharma H](https://avatars1.githubusercontent.com/u/16649181?v=3&s=400) for his useful [repo](/ranadeep-sharma/tutorial-repo). You can find more details in [Google](www.google.com)
+Many thanks to [Ranadeep Sharma H](/ranadeep-sharma) for his useful [repo](/ranadeep-sharma/tutorial-repo). You can find more details in [Google](www.google.com)
