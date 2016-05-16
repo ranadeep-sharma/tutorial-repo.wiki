@@ -1,11 +1,12 @@
-###Welcome to the tutorial-repo wiki!
+###*Welcome to the __tutorial-repo__ wiki!*
 
 #### Listed items
 1. This is a feature
  1. This is a sub-feature
-    1. 3rd level bulleted item
+    * 3rd level bulleted item
  2. Another sub-feature
 2. This is another feature
+  * Another additional sub-feature
 
 #### Sample Code snippet (block format). Phrase level format available as well.
 ```
