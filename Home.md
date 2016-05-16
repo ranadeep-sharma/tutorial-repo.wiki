@@ -7,19 +7,22 @@
  2. Another sub-feature
 2. This is another feature
 
-And here is a Java code snippet
+#### And here is a Java code snippet
 ```
 public static void main(String[] args) {
     // Do something.
 }
 ```
 
-####Here is a Tabular data
+#### Here is a Tabular data
 | Issue | Description | Assignee | Status |
 | ------- |----------- |------- | --------------- |
 | UI issue | Image distortion in home page's banner | John Doe | In-progress |
 | Web service issue | SOAP fault due to incorrect input validation | Patrick Swayze | Open |
 
+#### Sample hyperlinks
 Many thanks to [Ranadeep Sharma H](/ranadeep-sharma) for his useful [repo](/ranadeep-sharma/tutorial-repo). You can find more details in [Google](www.google.com)
 
-> Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.
+#### Sample Paragraphs
+> Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged.
+It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.
