@@ -3,7 +3,7 @@
 #### Some salient features
 1. This is a feature
  1. This is a sub-feature
-  1. 3rd level bulleted item
+    1. 3rd level bulleted item
  2. Another sub-feature
 2. This is another feature
 
@@ -16,9 +16,9 @@ public static void main(String[] args) {
 
 >Here is a separate paragraph
 
->Here is a Tabular data
+Here is a Tabular data
 |Issue | Description | Assignee | Status|
-----------------------------------------
+|-------|-----------|-------|---------------|
 |UI issue | Image distortion in home page's banner | John Doe | In-progress|
 |Web service issue | SOAP fault due to incorrect input validation | Patrick Swayze | Open|
 
