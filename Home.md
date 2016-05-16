@@ -22,7 +22,10 @@ public static void main(String[] args) {
 | Web service issue | SOAP fault due to incorrect input validation | Patrick Swayze | Open |
 
 #### Sample hyperlinks
-Many thanks to [Ranadeep Sharma H](/ranadeep-sharma) for his useful [repo](/ranadeep-sharma/tutorial-repo). You can find more details in [Google](www.google.com)
+Many thanks to [Ranadeep Sharma H](/ranadeep-sharma) for his useful [repo](/ranadeep-sharma/tutorial-repo).
+
+#### Sample image
+![CodeGeeks](/ranadeep-sharma/tutorial-repo/blob/master/matrix_saver.png)
 
 #### Sample Paragraphs
 > Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.
