@@ -8,5 +8,5 @@
 6. FAQs
 
 
-|  [Preface](/ranadeep-sharma/tutorial-repo/wiki) |
+|  [Home](/ranadeep-sharma/tutorial-repo/wiki) |
 | ------- |
