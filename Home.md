@@ -14,9 +14,7 @@ public static void main(String[] args) {
 }
 ```
 
->Here is a separate paragraph
-
-Here is a Tabular data
+####Here is a Tabular data
 | Issue | Description | Assignee | Status |
 | ------- |----------- |------- | --------------- |
 | UI issue | Image distortion in home page's banner | John Doe | In-progress |
