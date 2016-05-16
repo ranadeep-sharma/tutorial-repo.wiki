@@ -17,9 +17,9 @@ public static void main(String[] args) {
 >Here is a separate paragraph
 
 Here is a Tabular data
-|Issue | Description | Assignee | Status|
-|-------|-----------|-------|---------------|
-|UI issue | Image distortion in home page's banner | John Doe | In-progress|
-|Web service issue | SOAP fault due to incorrect input validation | Patrick Swayze | Open|
+| Issue | Description | Assignee | Status |
+| ------- |----------- |------- | --------------- |
+| UI issue | Image distortion in home page's banner | John Doe | In-progress |
+| Web service issue | SOAP fault due to incorrect input validation | Patrick Swayze | Open |
 
 Many thanks to [Ranadeep Sharma H](/ranadeep-sharma) for his useful [repo](/ranadeep-sharma/tutorial-repo). You can find more details in [Google](www.google.com)
